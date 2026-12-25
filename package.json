@@ -1,7 +1,7 @@
 {
   "name": "dsh-plugin-desktop-notify",
   "version": "0.6.5",
-  "engines": { "dsh": "0.3.0-rc.3 || 0.3.0-rc.4" },
+  "engines": { "dsh": "0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5" },
   "type": "module",
   "description": "Desktop notifications and a Dock/taskbar badge for DeepSeek Harness: a finished turn, a pending approval or question, and a failure, with click-through back to the session",
   "license": "MIT",

@@ -492,7 +492,7 @@ console.log("client-half harness")
   )
   check(
     "engine range names the locally tested and latest DSH releases",
-    pkg.engines?.dsh === "0.3.0-rc.3 || 0.3.0-rc.4",
+    pkg.engines?.dsh === "0.3.0-rc.3 || 0.3.0-rc.4 || 0.3.0-rc.5",
   )
 }
 
